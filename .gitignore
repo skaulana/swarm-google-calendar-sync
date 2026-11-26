@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+coverage/
+swarm-access-token*
+.env*
+credentials*
+*secret*.json
+*token*.json
+local-config*
+.clasp.json
+.clasprc.json
